@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Học Cùng Lười - Nền Tảng Học Tập Cho Trẻ Em</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header với linh vật -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <svg class="sloth-logo" viewBox="0 0 100 100" width="80" height="80">
+                    <!-- Thân chú lười -->
+                    <ellipse cx="50" cy="60" rx="28" ry="32" fill="#D4A574"/>
+                    <!-- Đầu -->
+                    <circle cx="50" cy="35" r="22" fill="#D4A574"/>
+                    <!-- Mắt trái -->
+                    <ellipse cx="42" cy="32" rx="5" ry="8" fill="#fff"/>
+                    <circle cx="42" cy="34" r="3" fill="#333"/>
+                    <!-- Mắt phải -->
+                    <ellipse cx="58" cy="32" rx="5" ry="8" fill="#fff"/>
+                    <circle cx="58" cy="34" r="3" fill="#333"/>
+                    <!-- Mũi -->
+                    <ellipse cx="50" cy="42" rx="3" ry="2" fill="#8B6F47"/>
+                    <!-- Miệng cười -->
+                    <path d="M 43 45 Q 50 50 57 45" stroke="#8B6F47" stroke-width="2" fill="none"/>
+                    <!-- Chân trái -->
+                    <ellipse cx="38" cy="85" rx="6" ry="8" fill="#D4A574"/>
+                    <!-- Chân phải -->
+                    <ellipse cx="62" cy="85" rx="6" ry="8" fill="#D4A574"/>
+                    <!-- Tay trái -->
+                    <ellipse cx="28" cy="65" rx="5" ry="12" fill="#D4A574" transform="rotate(-20 28 65)"/>
+                    <!-- Tay phải -->
+                    <ellipse cx="72" cy="65" rx="5" ry="12" fill="#D4A574" transform="rotate(20 72 65)"/>
+                    <!-- Điểm nhấn trên mặt -->
+                    <circle cx="42" cy="35" r="1.5" fill="#fff"/>
+                    <circle cx="58" cy="35" r="1.5" fill="#fff"/>
+                </svg>
+                <div class="logo-text">
+                    <h1>Học Cùng Lười</h1>
+                    <p class="tagline">Học chậm mà chắc!</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container" id="app">
+            <!-- Trang chủ - Danh sách khóa học -->
+            <div id="home-page" class="page active">
+                <div class="welcome-banner">
+                    <h2 class="bounce-in">Chào bạn nhỏ! 🌟</h2>
+                    <p>Hãy chọn một khóa học để bắt đầu hành trình học tập thú vị cùng Lười nhé!</p>
+                </div>
+
+                <div class="courses-grid" id="courses-grid">
+                    <!-- Courses will be loaded here by JavaScript -->
+                </div>
+            </div>
+
+            <!-- Trang chi tiết khóa học - Danh sách bài giảng -->
+            <div id="course-detail-page" class="page">
+                <button class="back-btn" onclick="goBack()">← Quay lại</button>
+                <div class="course-header" id="course-header">
+                    <!-- Course header will be loaded here -->
+                </div>
+                <div class="lessons-list" id="lessons-list">
+                    <!-- Lessons will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Trang bài giảng chi tiết -->
+            <div id="lesson-detail-page" class="page">
+                <button class="back-btn" onclick="goBack()">← Quay lại khóa học</button>
+                <div class="lesson-container" id="lesson-container">
+                    <!-- Lesson content will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Floating Sloth Mascot -->
+    <div class="floating-sloth" id="floating-sloth">
+        <svg viewBox="0 0 100 100" width="100" height="100">
+            <!-- Thân chú lười -->
+            <ellipse cx="50" cy="60" rx="28" ry="32" fill="#D4A574"/>
+            <!-- Đầu -->
+            <circle cx="50" cy="35" r="22" fill="#D4A574"/>
+            <!-- Mắt trái -->
+            <ellipse cx="42" cy="32" rx="5" ry="8" fill="#fff"/>
+            <circle cx="42" cy="34" r="3" fill="#333"/>
+            <!-- Mắt phải -->
+            <ellipse cx="58" cy="32" rx="5" ry="8" fill="#fff"/>
+            <circle cx="58" cy="34" r="3" fill="#333"/>
+            <!-- Mũi -->
+            <ellipse cx="50" cy="42" rx="3" ry="2" fill="#8B6F47"/>
+            <!-- Miệng cười -->
+            <path d="M 43 45 Q 50 50 57 45" stroke="#8B6F47" stroke-width="2" fill="none"/>
+            <!-- Chân trái -->
+            <ellipse cx="38" cy="85" rx="6" ry="8" fill="#D4A574"/>
+            <!-- Chân phải -->
+            <ellipse cx="62" cy="85" rx="6" ry="8" fill="#D4A574"/>
+            <!-- Tay trái -->
+            <ellipse cx="28" cy="65" rx="5" ry="12" fill="#D4A574" transform="rotate(-20 28 65)"/>
+            <!-- Tay phải -->
+            <ellipse cx="72" cy="65" rx="5" ry="12" fill="#D4A574" transform="rotate(20 72 65)"/>
+            <!-- Điểm nhấn trên mặt -->
+            <circle cx="42" cy="35" r="1.5" fill="#fff"/>
+            <circle cx="58" cy="35" r="1.5" fill="#fff"/>
+        </svg>
+        <div class="speech-bubble" id="speech-bubble">Chúc bạn học vui!</div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>🦥 Học Cùng Lười - Nền tảng học tập vui vẻ cho các bạn nhỏ 🌈</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
